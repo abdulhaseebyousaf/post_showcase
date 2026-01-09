@@ -1,9 +1,9 @@
 import { useEffect, useState } from "react";
 import "./index.css";
 import { Route, Routes } from "react-router-dom";
-import Posts from "./components/Posts";
-import Home from "./components/Home";
-import PostDetails from "./components/PostDetails";
+import Posts from "../src/components/Posts";
+import Home from "../src/components/Home";
+import PostDetails from "../src/components/PostDetails";
 import { useScroll, useSpring, motion } from 'framer-motion';
 function App() {
   const [records, setRecords] = useState([]);
