@@ -37,22 +37,21 @@ function PostDetails({ records }) {
   return (
     <div className="min-h-screen bg-gray-100 flex items-center justify-center px-4 py-8">
       <div className="w-full max-w-6xl bg-white rounded-2xl max-sm:rounded-sm shadow-2xl overflow-hidden hover:shadow-3xl transition-shadow duration-300">
-
         {/* IMAGE */}
         <div className="relative uppercase h-56 sm:h-64 md:h-80 lg:h-96">
-          <img src={imageUrl} alt={post.title} className="w-full h-full object-cover" />
-          <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent"></div>
+          <img src={imageUrl} loading="eager"  alt={post.title} className="w-full h-full object-cover" />
+          <div className="absolute inset-0  from-black/30 to-transparent"></div>
         </div>
 
         <div className="p-6 sm:p-8 space-y-6">
 
           {/* Title */}
-          <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 break-words whitespace-normal">
+          <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900  whitespace-normal">
             {post.title}
           </h2>
 
           {/* Body */}
-          <p className="text-base sm:text-lg md:text-xl text-gray-700 leading-relaxed break-words whitespace-normal">
+          <p className="text-base sm:text-lg md:text-xl text-gray-700 leading-relaxed  whitespace-normal">
             {post.body}
           </p>
 

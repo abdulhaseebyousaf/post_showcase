@@ -1,6 +1,6 @@
-import { useState, useEffect } from "react";
+import { useState, useEffect, } from "react";
 import { Link, useSearchParams } from "react-router-dom";
-
+import { isValidElement, createElement } from "react";
 const Posts = ({ records }) => {
   const itemsPerPage = 6;
   const [query, setQuery] = useState("");
@@ -28,7 +28,8 @@ const Posts = ({ records }) => {
         post.title.toLowerCase().includes(query.toLowerCase())
       )
     : [];
-
+console.log(isValidElement(<p />));
+console.log(isValidElement(createElement("p")));
   const pageCount = Math.max(
     1,
     Math.ceil(filteredRecords.length / itemsPerPage)
@@ -70,11 +71,11 @@ const Posts = ({ records }) => {
   );
   return (
     <div className="px-4 py-6 max-w-[1200px] mx-auto">
-        <div className="flex justify-center items-center font-serif  m-0 h-20"> 
-         <div className=' relative'>
-  <h2 className="first text-5xl -translate-x-1/2 -translate-y-8 absolute m-0">Posts
+        <div className="flex justify-center items-center font-serif w-auto m-0 h-20"> 
+         <div className=' flex justify-center w-full relative'>
+  <h2 className="first text-5xl max-sm:text-2xl  -translate-y-8 absolute w-auto m-0">Posts Management System
 </h2>
-  <h2 className="second first text-5xl -translate-x-1/2 -translate-y-8 absolute m-0">Posts
+  <h2 className="second first text-5xl w-auto max-sm:text-2xl -translate-y-8 absolute m-0">Posts Management System
 </h2>
 </div>
 </div>
@@ -97,7 +98,7 @@ const Posts = ({ records }) => {
             .split(" ")
             .slice(0, 3)
             .join("-");
-          const imageUrl = `https://picsum.photos/seed/${keywords}/600/400`;
+          const imageUrl =  `https://picsum.photos/seed/${keywords}/600/400`;
           return (
             <Link key={post.id} to={`/posts/${post.id}`}>
               <li className="bg-white rounded-2xl hover:scale-[1.01] shadow-lg hover:shadow-2xl transition-all duration-300 overflow-hidden flex flex-col h-full border border-gray-200">
@@ -105,6 +106,7 @@ const Posts = ({ records }) => {
                   className="w-full h-52 sm:h-48 md:h-56 object-cover"
                   src={imageUrl}
                   alt={post.title}
+                  loading="eager"
                 />
                 <div className="p-5 flex flex-col flex-1">
                   <h2 className="text-xl uppercase md:text-2xl font-bold mb-3 text-gray-900 line-clamp-2">
