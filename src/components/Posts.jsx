@@ -73,9 +73,9 @@ console.log(isValidElement(createElement("p")));
     <div className="px-4 py-6 max-w-[1200px] mx-auto">
         <div className="flex justify-center items-center font-serif w-auto m-0 h-20"> 
          <div className=' flex justify-center w-full relative'>
-  <h2 className="first text-5xl max-sm:text-2xl  -translate-y-8 absolute w-auto m-0">Posts Management System
+  <h2 className="first text-5xl max-sm:text-4xl  -translate-y-8 absolute w-auto m-0">Post Showcase
 </h2>
-  <h2 className="second first text-5xl w-auto max-sm:text-2xl -translate-y-8 absolute m-0">Posts Management System
+  <h2 className="second first text-5xl w-auto max-sm:text-4xl -translate-y-8 absolute m-0">Post Showcase
 </h2>
 </div>
 </div>
