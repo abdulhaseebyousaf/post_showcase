@@ -45,7 +45,7 @@ console.log(isValidElement(createElement("p")));
 
   const handlePageClick = (pageNumber) => {
     setCurrentPage(pageNumber);
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    window.scrollTo({ top: 0, behavior: "smooth"});
   };
 
   const handlePrevious = () =>
@@ -54,7 +54,7 @@ console.log(isValidElement(createElement("p")));
     currentPage < pageCount && handlePageClick(currentPage + 1);
 
   // Icons
-  const LikeIcon = ({ className }) => (
+  const LikeIcon = ({ className }) =>(
     <svg className={className} fill="currentColor" viewBox="0 0 24 24">
       <path d="M2 21h4V9H2v12zm20-11c0-1.1-.9-2-2-2h-6.31l.95-4.57.03-.32c0-.41-.17-.79-.44-1.06L13 1 6.59 7.41C6.22 7.78 6 8.3 6 8.83V19c0 1.1.9 2 2 2h8c.83 0 1.54-.5 1.84-1.22l3.02-7.05c.09-.23.14-.47.14-.73v-2z" />
     </svg>
