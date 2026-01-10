@@ -68,9 +68,16 @@ const Posts = ({ records }) => {
       <path d="M12 5c-7.633 0-11 7-11 7s3.367 7 11 7 11-7 11-7-3.367-7-11-7zm0 11a4 4 0 1 1 0-8 4 4 0 0 1 0 8z" />
     </svg>
   );
-
   return (
     <div className="px-4 py-6 max-w-[1200px] mx-auto">
+        <div className="flex justify-center items-center font-serif  m-0 h-20"> 
+         <div className=' relative'>
+  <h2 className="first text-5xl -translate-x-1/2 -translate-y-8 absolute m-0">Posts
+</h2>
+  <h2 className="second first text-5xl -translate-x-1/2 -translate-y-8 absolute m-0">Posts
+</h2>
+</div>
+</div>
       {/* Search Bar */}
       <div className="flex justify-center mb-8">
         <input
