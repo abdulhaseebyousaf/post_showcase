@@ -2,6 +2,9 @@
 body {
 	background: linear-gradient(-56deg, #046863b0, #104366ab, #1c2e46, #0d315a);
 	background-size: 400% 400%;
+	 -ms-overflow-style: none;
+  scrollbar-width: none; 
+  overflow-y: scroll;
 }
 
 

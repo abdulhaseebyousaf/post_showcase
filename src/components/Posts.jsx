@@ -28,8 +28,6 @@ const Posts = ({ records }) => {
         post.title.toLowerCase().includes(query.toLowerCase())
       )
     : [];
-console.log(isValidElement(<p />));
-console.log(isValidElement(createElement("p")));
   const pageCount = Math.max(
     1,
     Math.ceil(filteredRecords.length / itemsPerPage)
