@@ -1,6 +1,5 @@
 import { useState, useEffect, } from "react";
 import { Link, useSearchParams } from "react-router-dom";
-import { isValidElement, createElement } from "react";
 const Posts = ({ records }) => {
   const itemsPerPage = 6;
   const [query, setQuery] = useState("");
@@ -53,17 +52,17 @@ const Posts = ({ records }) => {
 
   // Icons
   const LikeIcon = ({ className }) =>(
-    <svg className={className} fill="currentColor" viewBox="0 0 24 24">
+    <svg className={className} fill="oklch(72.3% 0.219 149.579)" viewBox="0 0 24 24">
       <path d="M2 21h4V9H2v12zm20-11c0-1.1-.9-2-2-2h-6.31l.95-4.57.03-.32c0-.41-.17-.79-.44-1.06L13 1 6.59 7.41C6.22 7.78 6 8.3 6 8.83V19c0 1.1.9 2 2 2h8c.83 0 1.54-.5 1.84-1.22l3.02-7.05c.09-.23.14-.47.14-.73v-2z" />
     </svg>
   );
   const DislikeIcon = ({ className }) => (
-    <svg className={className} fill="currentColor" viewBox="0 0 24 24">
+    <svg className={className} fill="red" viewBox="0 0 24 24">
       <path d="M22 3h-4v12h4V3zM2 14c0 1.1.9 2 2 2h6.31l-.95 4.57-.03.32c0 .41.17.79.44 1.06L11 23l6.41-6.41c.37-.37.59-.89.59-1.42V5c0-1.1-.9-2-2-2H8c-.83 0-1.54.5-1.84 1.22L3.14 11.27c-.09.23-.14.47-.14.73v-2z" />
     </svg>
   );
   const EyeIcon = ({ className }) => (
-    <svg className={className} fill="currentColor" viewBox="0 0 24 24">
+    <svg className={className} fill="oklch(62.3% 0.214 259.815)" viewBox="0 0 24 24">
       <path d="M12 5c-7.633 0-11 7-11 7s3.367 7 11 7 11-7 11-7-3.367-7-11-7zm0 11a4 4 0 1 1 0-8 4 4 0 0 1 0 8z" />
     </svg>
   );
@@ -90,7 +89,7 @@ const Posts = ({ records }) => {
       </div>
 
       {/* Posts Grid */}
-      <ul className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-6">
+      <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
         {currentItems.map((post) => {
           const keywords = `${post.title} ${post.body}`
             .split(" ")
@@ -125,7 +124,7 @@ const Posts = ({ records }) => {
                       <DislikeIcon className="w-5 h-5 text-blue-500" />
                       <span className="text-sm">{post.reactions.dislikes}</span>
                     </div>
-                    <div className="flex items-center gap-1 text-green-600">
+                    <div className="flex items-center gap-1 text-gray-900">
                       <EyeIcon className="w-5 h-5" />
                       <span className="text-sm">{post.views}</span>
                     </div>
